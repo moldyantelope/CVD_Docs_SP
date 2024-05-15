@@ -13,6 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
+Yesterday I worked on the gitlab integration features. Today I am planning on working on the gitlab front-end pipelin.
 
 
 6. **Sophie**
