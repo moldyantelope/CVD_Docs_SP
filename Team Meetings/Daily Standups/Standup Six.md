@@ -1,6 +1,6 @@
 # Daily standup 6
 
-**14/5/2024 / 9:00 / Online**
+**15/5/2024 / 9:00 / Online**
 
 **Attendees**: Oskar, Lucas, Sophie, Tom, Stephanie
 
@@ -13,8 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
-Yesterday I worked on the gitlab integration features. Today I am planning on working on the gitlab front-end pipelin.
-
+Yesterday I failed to finish the pipeline. I planned my day poorly and had some setbacks. I will finish it today and work on the merging of municipalities
 
 6. **Sophie**
 
