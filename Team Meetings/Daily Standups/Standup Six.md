@@ -1,0 +1,28 @@
+# Daily standup 5
+
+**14/5/2024 / 9:00 / Online**
+
+**Attendees**: Oskar, Lucas, Sophie, Tom, Stephanie
+
+**Chair**: Stephanie
+
+**Minutes**: Oskar
+
+1. **Opening**
+2. **Approval of agenda**
+3. **Announcements**
+4. **Lucas**
+5. **Oskar**
+
+
+6. **Sophie**
+
+Yesterday I worked on the introduction as well as the code for the dropdown menu. I plan on having that done today, so a merge request will be on it's way.
+
+7. **Stephanie**
+8. **Tom**
+9. **Next meeting**
+
+Tomorrow 9:00
+
+10. **Closing**
