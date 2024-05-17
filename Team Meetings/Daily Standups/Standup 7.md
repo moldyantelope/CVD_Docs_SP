@@ -17,7 +17,7 @@ Yesterday I finished the front-end pipeline. I also started working on the munic
 6. **Sophie**
 7. **Stephanie**
 8. **Tom**
-Yesterday I worked on the prediction endpoint.
+Yesterday I worked on the prediction endpoint and today I will work on it more
 9. **Next meeting**
 
 Tomorrow 9:00
