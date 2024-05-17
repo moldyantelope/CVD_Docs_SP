@@ -20,7 +20,9 @@ Yesterday I failed to finish the pipeline. I planned my day poorly and had some 
 Yesterday I worked on the introduction as well as the code for the dropdown menu. I plan on having that done today, so a merge request will be on it's way.
 
 7. **Stephanie**
-8. **Tom**
+8. **Tom** 
+Yesterday I worked on the account management system. And today I will work on the prediction endpoint
+
 9. **Next meeting**
 
 Tomorrow 9:00
