@@ -1,66 +1,77 @@
-Week 3 meeting with coach 
-6/5/2024 / 15:00 / EWI
-Attendees: Christoph, Oskar, Lucas, Sophie, Tom, Stephanie
-Chair: Stephanie
-Minutes: Oskar
+# Week 3 Meeting with Coach
+**Date:** 6/5/2024  
+**Time:** 15:00  
+**Location:** EWI
 
-Opening
-Approval of agenda
-Announcements
+## Attendees:
+- Christoph
+- Oskar
+- Lucas
+- Sophie
+- Tom
+- Stephanie
 
-Plan midterm meeting with coach
-22nd morning 9am
-29th morning for midterm presentation coach
+**Chair:** Stephanie  
+**Minutes:** Oskar
 
-Role in the project 
-make as big or small as we want
-formally: grading + midterm
-Besides that we can have meetings like this one. General/officialy: Protect students from client (should not be a problem)
-Help students when they come up with overly naive solutions.
-We can bounce ideas of him and get feedback. Contact via teams (emails dont really work)
-We can be annoying. Scheduling manager via outlook should work. 
+## 1. Opening
 
-Feedback on project plan
-User dashboard : ux/ui product design
-Crime prediction: ethical issues, what is a good predictor
-Find borders of project
-Understand why client wants this project. Maybe they want to be able to replace parts of product. 
-Figure out for who we build this project. (Plan meeting with Client to figure it out)
-Counter argument to goal: Did you achieve your goals? Our project goals need to be met.
-Make sure you have answer for every part of project goal. For example: it is user-friendly? 
-Does it help with research for criminology? Define words more often. What is a solid
-foundation etc..
-Ask client for encryption for data and reasoning from confidential data
-Accurate predictions shouldnt be our job. Is factory method impressionable for people. 
-SEM standard design patterns arent very impressive.
-Every sentence should have an answer
-Stakeholders:
-Why question we're missing.
-Why would they do with tool like this?
-What would they use the dashboard for?
-Use cases: expand this section to understand what the software should be doing.
-What do people do with the dashboard? Export function? 
+## 2. Approval of Agenda
 
-We can ask format of new data: only municipality level.
-Make sure to format for granularity. Ask client!
+## 3. Announcements
 
-Time: timeline for data? Our job.
+## 4. Plan Midterm Meeting with Coach
+- **22nd May:** Morning 9am
+- **29th May:** Morning for midterm presentation coach
 
-How to store and use data should be more defined, more important than design patterns.
+## 5. Role in the Project
+- Make as big or small as we want.
+- Formally: grading + midterm.
+- Besides that, we can have meetings like this one.
+- General/officially: Protect students from the client (should not be a problem).
+- Help students when they come up with overly naive solutions.
+- We can bounce ideas off him and get feedback. Contact via Teams (emails don’t really work).
+- We can be annoying. Scheduling manager via Outlook should work.
 
-Endpoints cant be hardcoded (new data upload). This means where how we store data is usefull idea to plan for.
-Lofi is concerned about data that is being uploaded. (granularity and time not matching etc)
-Double check legal status of data
+## 6. Feedback on Project Plan
+- **User Dashboard:**
+  - UX/UI product design.
+- **Crime Prediction:**
+  - Ethical issues, what is a good predictor.
+  - Find borders of project.
+  - Understand why the client wants this project. Maybe they want to be able to replace parts of the product.
+  - Figure out for whom we are building this project. (Plan meeting with the client to figure it out).
+  - Counter-argument to the goal: Did you achieve your goals? Our project goals need to be met.
+  - Make sure you have an answer for every part of the project goal. For example: is it user-friendly?
+  - Does it help with research for criminology? Define words more often. What is a solid foundation, etc.
+  - Ask the client for encryption for data and reasoning from confidential data.
+  - Accurate predictions shouldn’t be our job. Is the factory method impressionable for people?
+  - SEM standard design patterns aren’t very impressive.
+  - Every sentence should have an answer.
+- **Stakeholders:**
+  - Why question we’re missing.
+  - Why would they use a tool like this?
+  - What would they use the dashboard for?
+  - **Use Cases:** Expand this section to understand what the software should be doing.
+    - What do people do with the dashboard? Export function?
 
-Ask client what they want do to with graph
-How to implement prediction algos
-wrong input data: what does it mean to correct it
-Check if we have data for additional filtering options 
+## 7. Additional Points
+- We can ask the format of new data: only municipality level.
+- Make sure to format for granularity. Ask the client!
+- **Time:** Timeline for data? Our job.
+- How to store and use data should be more defined, more important than design patterns.
+- Endpoints can’t be hardcoded (new data upload). This means where and how we store data is a useful idea to plan for.
+- Lofi is concerned about data that is being uploaded (granularity and time not matching, etc).
+- Double-check the legal status of data.
+- Ask the client what they want to do with the graph.
+- How to implement prediction algorithms.
+- Wrong input data: what does it mean to correct it?
+- Check if we have data for additional filtering options.
+- Ask Wang for NDA.
+- Maybe we will have to sign a collaboration agreement.
+- Work as a team!
 
-Ask Wang for NDA
-Maybe we will have to sign collab agreement
-Work as a team!
+## 8. Time Availability
+- Check his Teams schedule.
 
-Time availability 
-	Check his teams schedule
-Closing
+## 9. Closing
