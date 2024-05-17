@@ -27,6 +27,7 @@ Yesterday, next to the skills sessions, I created a draft for the table of conte
 Yesterday, I read through the code of conduct, however I was not yet able to edit it so that will be done today instead. This morning Sophie and I went over the current figma designs and made changes based on the information from the previous meeting with the client. Today, I will be continuing on the figma designs, editing the code of conduct and table of contents, and writing my individual introduction paragraphs.
 
 1. **Tom**
+Yesterday me and lucas worked on the CoC, it took way longer than I expected
 2. **Next meeting**
 
 Tomorrow 9:00
