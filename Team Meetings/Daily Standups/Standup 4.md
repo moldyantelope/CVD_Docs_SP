@@ -26,6 +26,8 @@ This weekend, I worked really hard on getting the municipality’s borders. Thos
 I was not able to work over the weekend due to external commitments.
 
 1. **Tom**
+Over the weekend I could really work on the project because of a family vacation, so today we are going to divide tasks and I will be taking more taks so to catch up with the work I could do in the weekend
+
 2. **Next meeting**
 
 Tomorrow 9:00
