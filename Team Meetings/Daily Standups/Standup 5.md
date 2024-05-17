@@ -23,6 +23,9 @@ Yesterday, I began working on making the dropdown menu and map interconnected. T
 
 1. **Stephanie**
 2. **Tom**
+
+Yesterday we divided tasks for the week and today I will work on them
+
 3. **Next meeting**
 
 Tomorrow 9:00
