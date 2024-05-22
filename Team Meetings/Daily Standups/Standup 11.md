@@ -13,6 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
+Yesterday I mostly worked on the TU Module for the writing assignment, and did a lot of code reviews. Today I will study for my resit on Friday.
 6. **Sophie**
 Yesterday I added functionality such that the dropdown menu listens to the map and created functionality for two municipalities to be chosen. Today I want to continue on the interaction from the dropdown menu to the map and I might get started on testing. 
 7. **Stephanie**
