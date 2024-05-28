@@ -17,6 +17,7 @@
 I didn't manage to get the backend connectivity done this weekend, it will probably be done today. I also started on testing my components, with the dropdown menu being done.
 7. **Stephanie**
 8. **Tom**
+
 9. **Next meeting**
 
 Tomorrow 9:00
