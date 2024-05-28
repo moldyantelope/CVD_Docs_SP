@@ -17,6 +17,7 @@
 I will have more time during the weekend, for now there isn't really an update.
 7. **Stephanie**
 8. **Tom**
+Yesterday I search for real world data to use in the system. Today I will proces it a bit to show it to the group and so we can review it.
 9. **Next meeting**
 
 Tomorrow 9:00
