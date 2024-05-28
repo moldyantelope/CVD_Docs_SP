@@ -17,6 +17,7 @@
 Yesterday I was able to connect the backend to the frontend. The requests don't make sense yet, I just made sure I was able to send a request. This I will work on today and tomorrow, a lot of the time today will go to the TU Delft modules.
 7. **Stephanie**
 8. **Tom**
+Yesterday I did research on how to make it so user can add new prediction models to the system. Today I will research other potions to tackle this problem, so we can give our client tomorrow some options and maybe start implementation
 9. **Next meeting**
 
 Tomorrow 9:00
