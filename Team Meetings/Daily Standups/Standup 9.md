@@ -18,6 +18,7 @@ Over the weekend, I updated the requirements and worked on the mysql server. I b
 Today I want to get the interaction between the map and the dropdown menu done. If I have time, I also want to get started on testing. Next to that, I want to work on the midterm presentation.
 7. **Stephanie**
 8. **Tom**
+Today I will work on the presentation of the midterm
 9. **Next meeting**
 
 Tomorrow 9:00
