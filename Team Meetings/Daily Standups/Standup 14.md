@@ -16,6 +16,7 @@
 6. **Sophie**
 I didn't manage to get the backend connectivity done this weekend, it will probably be done today. I also started on testing my components, with the dropdown menu being done.
 7. **Stephanie**
+Today I will start working on creating a login and sign up page. 
 8. **Tom**
 Today I will look at ways to make it so people can add new prediction models
 
