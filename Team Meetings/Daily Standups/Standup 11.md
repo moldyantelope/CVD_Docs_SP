@@ -17,7 +17,7 @@ Yesterday I mostly worked on the TU Module for the writing assignment, and did a
 6. **Sophie**
 Yesterday I added functionality such that the dropdown menu listens to the map and created functionality for two municipalities to be chosen. Today I want to continue on the interaction from the dropdown menu to the map and I might get started on testing. 
 7. **Stephanie**
-Today we have the midterm presentation. We will discuss the feedback afterwards.
+Yesterday, I finished adding all the upload page elements, but they haven't been connected to the backend yet. Today we have the midterm presentation. We will discuss the feedback afterwards.
 8. **Tom**
 Yesterday I work on the presentation and wrote text for the presentation. Today we have the midterm presentation
 9. **Next meeting**
