@@ -16,6 +16,7 @@
 6. **Sophie**
 Yesterday I wanted to continue on the interaction from the dropdown menu to the map, but didn't manage to get it done. I will try to do so today.
 7. **Stephanie**
+Yesterday I started working on refactoring the front-end code, today I will continue refactoring. I will also work on making the upload page only accessible if the user is an admin.
 8. **Tom**
 Yesterday we had our midterm meeting, after that we talked about how we are going to get MVP as soon as possible. In that meeting I got the task of finding data. so Today I will do that
 9. **Next meeting**
