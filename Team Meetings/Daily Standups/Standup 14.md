@@ -17,6 +17,7 @@
 I didn't manage to get the backend connectivity done this weekend, it will probably be done today. I also started on testing my components, with the dropdown menu being done.
 7. **Stephanie**
 8. **Tom**
+Today I will look at ways to make it so people can add new prediction models
 
 9. **Next meeting**
 
