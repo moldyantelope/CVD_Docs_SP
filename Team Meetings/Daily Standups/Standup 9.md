@@ -17,6 +17,7 @@ Over the weekend, I updated the requirements and worked on the mysql server. I b
 6. **Sophie**
 Today I want to get the interaction between the map and the dropdown menu done. If I have time, I also want to get started on testing. Next to that, I want to work on the midterm presentation.
 7. **Stephanie**
+OVer the weekend I added the crime selector and set up a proper branch so I can work on making the upload page this week.
 8. **Tom**
 Today I will work on the presentation of the midterm
 9. **Next meeting**
