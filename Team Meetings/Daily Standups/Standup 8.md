@@ -17,6 +17,7 @@
 Today I don't have a lot of time, the main thing I want to do is discussing the next steps with the team. 
 7. **Stephanie**
 8. **Tom**
+Yesterday I finished the prediction endpoint and today I will review code and fix the feedback I get on my MR
 9. **Next meeting**
 
 Tomorrow 9:00
