@@ -17,6 +17,7 @@
 Yesterday I wanted to continue on the interaction from the dropdown menu to the map, but didn't manage to get it done. I will try to do so today.
 7. **Stephanie**
 8. **Tom**
+Yesterday we had our midterm meeting, after that we talked about how we are going to get MVP as soon as possible. In that meeting I got the task of finding data. so Today I will do that
 9. **Next meeting**
 
 Tomorrow 9:00
