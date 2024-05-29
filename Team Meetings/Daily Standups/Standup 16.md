@@ -1,0 +1,24 @@
+# Daily standup 16
+
+**29/5/2024 / 9:00 / Online**
+
+**Attendees**: Oskar, Lucas, Sophie, Tom, Stephanie
+
+**Chair**: Stephanie
+
+**Minutes**: Oskar
+
+1. **Opening**
+2. **Approval of agenda**
+3. **Announcements**
+4. **Lucas**
+5. **Oskar**
+6. **Sophie**
+Today I will, together with the rest of the team, work on connecting the frontend to the backend and getting the graphs to work with actual data.
+7. **Stephanie**
+8. **Tom**
+9. **Next meeting**
+
+Tomorrow 9:00
+
+10. **Closing**
