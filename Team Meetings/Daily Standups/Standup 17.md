@@ -18,6 +18,7 @@ The graph works with actual data and the options are called from the backend. To
 7. **Stephanie**
 Yesterday I managed to merge the dev branch into the login branch which was quite the headache as some of the tests weren't working. Today I will finish the login and sign up pages, moving the sign up page to a seperate view and testing both. 
 8. **Tom**
+Yesterday I work on the prediction endpoint. Today I began working on the prediction endpoint but after a meeting we decided that it was more important to update our requirements so I will finish that before I will continue working on the predictions
 9. **Next meeting**
 
 Tomorrow 9:00
