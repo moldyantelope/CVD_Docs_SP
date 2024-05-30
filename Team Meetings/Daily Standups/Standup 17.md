@@ -16,6 +16,7 @@
 6. **Sophie**
 The graph works with actual data and the options are called from the backend. Today I will work on having two municipalities in the graph.
 7. **Stephanie**
+Yesterday I managed to merge the dev branch into the login branch which was quite the headache as some of the tests weren't working. Today I will finish the login and sign up pages, moving the sign up page to a seperate view and testing both. 
 8. **Tom**
 9. **Next meeting**
 
