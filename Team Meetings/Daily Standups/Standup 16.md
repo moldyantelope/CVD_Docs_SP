@@ -18,6 +18,7 @@ Today I will, together with the rest of the team, work on connecting the fronten
 7. **Stephanie**
 Today I will work on fixing the merge between dev and the testing branch to resolve the merge conflicts. 
 8. **Tom**
+Yesterday I couldnt do a lot because I got pretty sick from allergies. Today I will be working on the prediction endpoint because that needs to change after we talked about it to the client.
 9. **Next meeting**
 
 Tomorrow 9:00
