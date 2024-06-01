@@ -13,6 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
+Over the weekend I will work on fixing the pipeline for backend and adding test coverage reports
 6. **Sophie**
 Over the weekend I will continue working on connecting everything from the backend and testing the map.
 7. **Stephanie**
