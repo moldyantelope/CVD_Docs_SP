@@ -17,6 +17,7 @@ I worked on fixing the pipelines for front and back-end. Today I will go to Rott
 6. **Sophie**
 I refactored the different parts of the dashboard into separate elements. I also started testing. Today will go to the user tests.
 7. **Stephanie**
+Today we will be going to Rotterdam to perform some user tests, then i will be starting on designing the acocunt page and creating the sprint 5 overview.
 8. **Tom**
 9. **Next meeting**
 
