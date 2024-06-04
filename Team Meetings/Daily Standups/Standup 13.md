@@ -22,6 +22,6 @@ Today, I will really focus on setting up and writing tests for all the front-end
 Yesterday I search for real world data to use in the system. Today I will proces it a bit to show it to the group and so we can review it.
 9. **Next meeting**
 
-Tomorrow 9:00
+Next week Monday 9:00
 
 10. **Closing**
