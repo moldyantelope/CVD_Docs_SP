@@ -13,6 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
+Yesterday I spent most of my time doing the user testing in rotterdam and then spent some time adding new issues based on their reviews.
 6. **Sophie**
 Yesterday we dedicated a lot of time to the user tests. Today I will start working on implementing the recommendations that were found yesterday.
 7. **Stephanie**
