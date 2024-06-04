@@ -8,8 +8,7 @@
 
 **Minutes**: Oskar
 
-1. **Opening  
-    **
+1. **Opening**
 2. **Approval of agenda**
 3. **Announcements**
 4. **Lucas**
