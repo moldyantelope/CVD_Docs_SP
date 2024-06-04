@@ -20,6 +20,6 @@ Over the weekend I will continue working on connecting everything from the backe
 8. **Tom**
 9. **Next meeting**
 
-Tomorrow 9:00
+Next week Monday 9:00
 
 10. **Closing**
