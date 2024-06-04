@@ -18,7 +18,6 @@ Yesterday I finished the front-end pipeline. I also started working on the munic
 Yesterday I wrapped up the dropdown menu and created a merge request. I don't have a lot of time today, it will mostly just be the TA meeting for me.
 7. **Stephanie**
 Yesterday I continued working on implementing the graph options. I finsihed the welfare measure table and will continue working on the normalization selection. Today I will also rework some of the wording in the requirements.
-
 8. **Tom**
 Yesterday I worked on the prediction endpoint and today I will work on it more
 9. **Next meeting**
