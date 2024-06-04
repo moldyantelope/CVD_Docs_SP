@@ -13,6 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
+I worked on fixing the pipelines for front and back-end. Today I will go to Rotterdam for user testing with Stephanie and Sophie.
 6. **Sophie**
 I refactored the different parts of the dashboard into separate elements. I also started testing. Today will go to the user tests.
 7. **Stephanie**
