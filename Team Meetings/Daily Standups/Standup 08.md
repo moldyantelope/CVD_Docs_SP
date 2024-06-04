@@ -21,6 +21,6 @@ I finished the normalization and welfare elements and will make a merge request 
 Yesterday I finished the prediction endpoint and today I will review code and fix the feedback I get on my MR
 9. **Next meeting**
 
-Tomorrow 9:00
+Next week Monday 9:00
 
 10. **Closing**
