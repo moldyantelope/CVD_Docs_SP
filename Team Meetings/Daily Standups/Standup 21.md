@@ -13,6 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
+Yesterday I worked on upping the back-end testing coverage to over 80%. I also started working on implementing lasso regression. Today I will continue working on lasso regression.
 6. **Sophie**
 Today will go mostly to preparing and having meetings. I also will continue my work on testing. 
 7. **Stephanie**
