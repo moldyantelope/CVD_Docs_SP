@@ -13,6 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
+Yesterday I made a script that creates and adjency matrix for municipalities in the Netherlands. Today I will try and add that to the prediction formula.
 6. **Sophie**
 I am still not feeling great today. I will try to finish most of the testing and the interaction from the dropdown menu to the map this weekend.
 7. **Stephanie**
