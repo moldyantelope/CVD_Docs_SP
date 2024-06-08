@@ -1,6 +1,6 @@
 # Daily standup 22
 
-**05/6/2024 / 9:00 / Online**
+**06/6/2024 / 9:00 / Online**
 
 **Attendees**: Oskar, Lucas, Sophie, Tom, Stephanie
 
