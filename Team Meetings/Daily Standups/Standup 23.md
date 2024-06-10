@@ -18,6 +18,7 @@ Yesterday I made a script that creates and adjency matrix for municipalities in 
 I am still not feeling great today. I will try to finish most of the testing and the interaction from the dropdown menu to the map this weekend.
 7. **Stephanie**
 8. **Tom**
+Today I will work on the heatmap and try to get it merged and also get the connecting login MR merged
 9. **Next meeting**
 
 Next week Monday 9:00
