@@ -18,6 +18,7 @@ Yesterday I made a script that creates and adjency matrix for municipalities in 
 I worked on testing, adding the second municipality to the graph and the lay-out of the dashboard during the weekend. Today I will work on adding the prediction to the graph.
 7. **Stephanie**
 8. **Tom**
+Today I fixed some bug in my MR that got pointed out over the weekend
 9. **Next meeting**
 
 Tomorrow 9:00
