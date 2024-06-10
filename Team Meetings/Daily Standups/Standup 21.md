@@ -18,6 +18,7 @@ Yesterday I worked on upping the back-end testing coverage to over 80%. I also s
 Today will go mostly to preparing and having meetings. I also will continue my work on testing. 
 7. **Stephanie**
 8. **Tom**
+I got stuck with the prediction using lasso regression and Oskar will work on it from now on. I will start connecting the login and sign-up to the backend
 9. **Next meeting**
 
 Tomorrow 9:00
