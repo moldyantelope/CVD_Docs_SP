@@ -19,6 +19,7 @@ Yesterday we dedicated a lot of time to the user tests. Today I will start worki
 7. **Stephanie**
 Yesterday I went to Rotterdam as well for the user testing and started working on the acocunt page designs. Today I will start with a basic account page setup and start looking at connecting it to the backend.
 8. **Tom**
+Yesterday worked on the prediction using lasso regression, and today I will work on it more
 9. **Next meeting**
 
 Tomorrow 9:00
