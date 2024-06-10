@@ -19,6 +19,7 @@ I refactored the different parts of the dashboard into separate elements. I also
 7. **Stephanie**
 Today we will be going to Rotterdam to perform some user tests, then i will be starting on designing the acocunt page and creating the sprint 5 overview.
 8. **Tom**
+Over the weekend I finished the new requirements. Today I will work further on the prediction with Lasso Regression
 9. **Next meeting**
 
 Tomorrow 9:00
