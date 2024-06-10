@@ -18,6 +18,7 @@ Over the weekend I will work on fixing the pipeline for backend and adding test 
 Over the weekend I will continue working on connecting everything from the backend and testing the map.
 7. **Stephanie**
 8. **Tom**
+Today and over the weekend I will work on the new requirements
 9. **Next meeting**
 
 Next week Monday 9:00
