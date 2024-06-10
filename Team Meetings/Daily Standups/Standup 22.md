@@ -18,6 +18,7 @@ Yesterday I finished lasso regression without municpality adjencancy matrix. I s
 Yesterday I worked on testing, today I am feeling sick so I will see what I can do.
 7. **Stephanie**
 8. **Tom**
+Yesterday I started connecting the login page and the sign up page to the backend. Today I will finish it and start working on the Heatmap. Making the heatmap and giving colors to the municipalities.
 9. **Next meeting**
 
 Tomorrow 9:00
