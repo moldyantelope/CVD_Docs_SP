@@ -17,6 +17,7 @@
 Yesterday I added the predictions to the graph and discovered a bug. Today will go to writing the draft report. 
 7. **Stephanie**
 8. **Tom**
+Today I will write on the draft report
 9. **Next meeting**
 
 Tomorrow 9:00
