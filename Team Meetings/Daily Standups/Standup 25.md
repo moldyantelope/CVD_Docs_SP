@@ -16,6 +16,7 @@
 6. **Sophie**
 Yesterday I added the predictions to the graph and discovered a bug. Today will go to writing the draft report. 
 7. **Stephanie**
+Today I will be working a little more on fixing the upload page bugs, then I will write the summary and conclusion for the final report draft.
 8. **Tom**
 Today I will write on the draft report
 9. **Next meeting**
