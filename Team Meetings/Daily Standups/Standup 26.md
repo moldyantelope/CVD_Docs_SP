@@ -13,6 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
+Yesterday I worked on writing on the draft report, Today I will work on fixing the prediction algorithm.
 6. **Sophie**
 Yesterday I spent most of my time writing the draft report. Today I will update some issues in gitlab and finalise the mr for prediction, even though that is not ready in the back-end.
 7. **Stephanie**
