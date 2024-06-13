@@ -15,6 +15,7 @@
 5. **Oskar**
 Yesterday, I fixed the prediction algorithm. However the coefficients are wrong, I will email Bart about this today. I will also look into solutions for gitlab pipeline (Ottos Mattermost Message)
 6. **Sophie**
+I will work on resdesigning today.
 7. **Stephanie** 
 8. **Tom**
 9. **Next meeting**
