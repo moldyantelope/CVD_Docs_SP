@@ -1,4 +1,4 @@
-# Daily standup 26
+# Daily standup 27
 
 **13/6/2024 / 9:00 / Online**
 
