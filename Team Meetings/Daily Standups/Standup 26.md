@@ -19,6 +19,7 @@ Yesterday I spent most of my time writing the draft report. Today I will update 
 7. **Stephanie** 
 Yesterday I worked on writing the summary and conclusion for the final report draft. Today I will do a bit of git maintenance by updating the milestone and issue, then I will continue working on the uplload page issues. These seem to be caused by the admin authenticaiton so ther may need to be more system wide changes made. So this may still take a while.
 8. **Tom**
+Today I will work on implementing tests for the heatmap
 9. **Next meeting**
 
 Tomorrow 9:00
