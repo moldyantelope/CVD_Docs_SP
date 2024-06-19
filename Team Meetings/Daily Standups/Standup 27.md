@@ -18,6 +18,7 @@ Yesterday, I fixed the prediction algorithm. However the coefficients are wrong,
 I will work on resdesigning today.
 7. **Stephanie** 
 8. **Tom**
+Yesterday I worked on testing the heatmap but it is harder than expected and yesterday I could not really figure it out. Today I will work further on it
 9. **Next meeting**
 
 Tomorrow 9:00
