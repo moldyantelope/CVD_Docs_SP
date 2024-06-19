@@ -17,6 +17,7 @@
 Yesterday I worked on some of the user requests, which I will continue today.
 7. **Stephanie** 
 8. **Tom**
+Yesterday I worked on the issues related to the user requests. Today I will work on it further, and fix some bugs I found yesterday with the login and sign up. There are quite a few so I will first be fixing them before I will continue on the user requests
 9. **Next meeting**
 
 Tomorrow 9:00
