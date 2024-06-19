@@ -17,6 +17,7 @@
 Over the weekend I made the dashboard prettier and more dynamic. I created an mr for that. 
 7. **Stephanie** 
 8. **Tom**
+Today I will work on the issues related to the UserRequests. I will pick a few and implement them
 9. **Next meeting**
 
 Tomorrow 9:00
