@@ -17,6 +17,7 @@
 Yesterday I started on redesigning, today I will wrap that up, as well as make the dashboard dynamically update on change. 
 7. **Stephanie** 
 8. **Tom**
+Yesterday I worked on testing the map but I could not get it to work, I will let it rest for now because I "wasted"too much time on it already. Today I will work on the feedback the TA has given us about the design of the heatmap
 9. **Next meeting**
 
 Next week Monday 9:00
