@@ -12,7 +12,7 @@
 2. **Approval of agenda**
 3. **Announcements**
 4. **Lucas**
-5. **Oskar**
+5. **Oskar** Yesterday, I made new issues and distributed them on gitlab. Today I will focus on handling MRs
 6. **Sophie**
 Yesterday I started on redesigning, today I will wrap that up, as well as make the dashboard dynamically update on change. 
 7. **Stephanie** 
