@@ -12,7 +12,8 @@
 2. **Approval of agenda**
 3. **Announcements**
 4. **Lucas**
-5. **Oskar**
+5. **Oskar** 
+Yesterday I fixed the municipalities, and I worked with Sophie on prediction. Today I cannot code
 6. **Sophie**
 Yesterday I worked on some of the user requests, which I will continue today.
 7. **Stephanie** 
