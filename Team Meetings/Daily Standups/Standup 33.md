@@ -17,6 +17,7 @@
 Yesterday I finished the mock prediction visualisation. Today I will work on everything that pops up that still needs to be done.
 7. **Stephanie** 
 8. **Tom**
+Today I will impelement the log download functionality on the frontend and make the info icons. And I will be available to help with the report 
 9. **Next meeting**
 
 Next week Monday 9:00
