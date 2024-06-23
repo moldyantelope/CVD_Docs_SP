@@ -13,6 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
+I will spend the whole day working on the report
 6. **Sophie**
 Yesterday I fixed a lot of small things and user requests, as well as the interaction from the dropdown to the map. Today will go to meetings and the report.
 7. **Stephanie** 
