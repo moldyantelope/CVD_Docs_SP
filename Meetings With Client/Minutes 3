@@ -1,0 +1,54 @@
+# Lasso Regression Meeting
+**Date:** 29/5/2024  
+**Time:** 10:00  
+**Location:** Online
+**Attendees:** Ms Wang, Bart, Oskar, Lucas, Sophie, Tom, Stephanie  
+**Chair:** Stephanie  
+**Minutes:** Oskar  
+
+## Agenda
+
+1. **Opening**
+Meeting opens at 10:01
+
+2. **Approval of Agenda**
+Everyone has checked the agenda or has it open now. Ms. Wang has one question about the preprocessing of the data.
+
+3. **Announcements**
+
+4. **Update on data**
+We have new social welfare data. We have real world data. We have merged the municipalities over the year. We can add pretty much any csv file from CBS to add data. Same for the crime types.
+Right now we dont need much more crime types, we can show them how to upload new data. 
+
+5. **New requirements**
+- **Heatmap (changes over time)
+Ms. Wang thinks its very nice to have a heatmap that indicates total amount of crime per city over time. On main dashboard view. 
+
+She believes maybe start and end time are maybe not needed. We can just show everything. If a user clicks on a year on the graph, they can see the data for that year.
+
+- **Table of data**
+No table but clickable. 
+Export raw data from graph.
+
+- **More than 2 municipalities**
+Can compare more than 2 municipalities in one figure. 3 is good enough. Box where you can click on which you want to see (hide and show graph lines). Its not a main priority.
+
+
+- **Detour: prediction**
+We are having trouble with users uploading their own algorithm. 
+It can be nice to add extra economic features to algorithm. If we can make it so others can add new java class, thats also really nice. Look into learning for algorithm. Use lasso regression. We have to take a better look into the document and the 4 coefficients and only then start focussing on extending it.
+We still need to add tawo curves, one that shows algo and one that shows ground truth. We will get objective function to double check.
+
+6. **User testing with criminologists**
+Mr Bart thinks he can arrange that.  We set June 6th for now, around 14 in the afternoon. 
+
+7. **Final report**
+- **Who are our stakeholders?**
+Interdisciplinary researches and criminologists (them, PhD students etc) and potentially people from public bodies. 
+
+- **Target audience?**
+
+8. **Next meeting**
+
+9. **Closing**
+10:41
