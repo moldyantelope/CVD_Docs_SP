@@ -13,6 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
+I will spend the whole day on the report again
 6. **Sophie**
 I fixed some small things yesterday, I will continue to do so today. I will work on normalisation and different graph types.
 7. **Stephanie** 
