@@ -13,6 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
+I have slept a combined 8 hours the last three days, yet, again today I shall work on the report
 6. **Sophie**
 Yesterday I finished the mock prediction visualisation. Today I will work on everything that pops up that still needs to be done.
 7. **Stephanie** 
