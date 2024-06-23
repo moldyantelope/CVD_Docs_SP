@@ -17,6 +17,7 @@
 I fixed some small things yesterday, I will continue to do so today. I will work on normalisation and different graph types.
 7. **Stephanie** 
 8. **Tom**
+Today I will work on the login error messages and fix other small stuff
 9. **Next meeting**
 
 Tomorrow 9:00
