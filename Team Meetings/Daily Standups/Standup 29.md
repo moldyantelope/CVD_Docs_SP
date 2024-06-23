@@ -13,6 +13,7 @@
 3. **Announcements**
 4. **Lucas**
 5. **Oskar**
+Today I will fix the municipalities mapping issue, i will work on predicting with Sophie
 6. **Sophie**
 Over the weekend I made the dashboard prettier and more dynamic. I created an mr for that. 
 7. **Stephanie** 
