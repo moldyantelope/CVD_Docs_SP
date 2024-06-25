@@ -16,7 +16,8 @@
 6. **Sophie**
 Today I will fix bugs if thats necessary and prepare for the presentation.
 7. **Stephanie** 
-8. **Tom**
+8. **Tom**'
+Today I will help with the presentation and I will fix some bugs.
 9. **Next meeting**
 
 Tomorrow 9:00, last one!
